@@ -70,3 +70,14 @@ amazon-etl-pipeline/
 * Docker Containerization
 * AWS S3 Storage
 * Automated Scheduling
+
+## Project Screenshots
+
+### ETL Pipeline Success
+![ETL Success](screenshots/etl_success.png)
+
+### PostgreSQL Table
+![PostgreSQL](screenshots/postgres_table.png)
+
+### SQL Analytics Queries
+![SQL Queries](screenshots/sql_queries.png)
